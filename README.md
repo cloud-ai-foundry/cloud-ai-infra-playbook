@@ -21,7 +21,7 @@ This repository distills real-world architectural patterns into vendor-neutral, 
 ## Playbook Roadmap (Season 1)
 
 ### Module 1: Enterprise Cloud Foundations
-- [ ] **01. 0-to-1 Cloud Platform: What to Build First vs. What to Defer** *(Coming Next)*
+- [x] **[01. 0-to-1 Cloud Platform: What to Build First vs. What to Defer](./01-cloud-platform-0-to-1.md)**
 - [ ] **02. Hybrid & Multi-Cloud Landing Zones for Regulated Industries**
 - [ ] **03. Pragmatic HA/DR Design: Aligning RTO/RPO with Real Budgets**
 
